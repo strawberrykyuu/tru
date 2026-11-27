@@ -1,3 +1,4 @@
+```mermaid
 usecaseDiagram
     actor "Volunteer" as VOL
     actor "Emergency Coordinator" as EC
@@ -37,3 +38,4 @@ usecaseDiagram
     UC_SubmitReport ..> UC_TextReport : <<include>>
     UC_ApproveAlloc ..> UC_Dispatch : <<include>>
     UC_ReviewAI ..> UC_MonitorResources : <<include>>
+```
